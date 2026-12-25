@@ -194,8 +194,41 @@ button:hover {
     letter-spacing: 2px;
 }
 
+/* Responsive Design */
 
+@media screen and (max-width: 600px) {
 
+    .dashboard {
+        width: 94%;
+        margin: 20px auto;
+    }
 
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 5px;
+    }
+
+    .welcome {
+        padding: 25px;
+    }
+
+    .stats {
+        grid-template-columns: 1fr;
+    }
+
+    .task-input {
+        flex-direction: column;
+    }
+
+    .task-input button {
+        width: 100%;
+    }
+
+    #timer-display {
+        font-size: 42px;
+    }
+
+}
 
 
